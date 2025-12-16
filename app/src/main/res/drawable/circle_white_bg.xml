@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+
+    <!-- Warna dasar putih -->
+    <solid android:color="#FFFFFF" />
+
+    <!-- Garis tepi kuning tebal (sesuai tema tombol) -->
+    <stroke
+        android:width="4dp"
+        android:color="#FACC15" />
+
+    <!-- Opsional: Menambahkan padding agar icon di dalamnya tidak mepet -->
+    <padding
+        android:bottom="8dp"
+        android:left="8dp"
+        android:right="8dp"
+        android:top="8dp" />
+</shape>

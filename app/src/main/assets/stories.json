@@ -1,0 +1,49 @@
+[
+  {
+    "id": "s001",
+    "title": "Si Kancil & Buaya",
+    "category": "Fabel",
+    "colorTheme": "green",
+    "audioFile": "bgm_fabel.mp3",
+    "coverImage": "kancil_cover.png",
+    "desc": "Kancil cerdik menyeberangi sungai penuh buaya.",
+    "pages": [
+      {
+        "text": "Di sebuah hutan yang damai, hiduplah seekor Kancil yang cerdik. Pagi itu, Kancil bangun dengan perut berbunyi. Krucuk... krucuk... Aduh, aku lapar sekali, gumam Kancil. Dia berjalan mencari buah-buahan, tapi hutan sedang sepi. Tidak ada makanan sama sekali!",
+        "imageFile": "kancil_1.png",
+        "bgColor": "#DCFCE7"
+      },
+      {
+        "text": "Kancil terus berjalan sampai ke pinggir hutan. Tiba-tiba, matanya terbelalak! Di depannya ada ladang luas yang bermandikan cahaya matahari. Wah, tempat apa itu? Hijau dan segar sekali! Kancil mengintip dengan penasaran dari balik semak-semak.",
+        "imageFile": "kancil_2.png",
+        "bgColor": "#BBF7D0"
+      },
+      {
+        "text": "Kancil mendekat pelan-pelan. Hidungnya kembang-kempis mencium bau segar. Ternyata itu ladang timun! Timun-timunnya besar, gemuk, dan tampak sangat berair. Tetes... air liur Kancil menetes. Satu gigitan saja pasti enak sekali, pikirnya. Telinganya bergerak-gerak, memastikan tidak ada yang melihat.",
+        "imageFile": "kancil_3.png",
+        "bgColor": "#86EFAC"
+      }
+    ]
+  },
+  {
+    "id": "s002",
+    "title": "Timun Mas",
+    "category": "Legenda",
+    "colorTheme": "yellow",
+    "audioFile": "bgm_legend.mp3",
+    "coverImage": "timun_cover.png",
+    "desc": "Gadis pemberani melawan raksasa hijau.",
+    "pages": [
+      {
+        "text": "Di kebunnya yang hijau, Mbok Srini menemukan sebuah keajaiban! Sebuah mentimun emas raksasa yang bercahaya. Hati-hati, ia membukanya... Wah! Ada bayi cantik di dalamnya. Hati Mbok Srini berbunga-bunga. Ia tidak lagi sendiri.",
+        "imageFile": "timun_1.png",
+        "bgColor": "#FEF9C3"
+      },
+      {
+        "text": "Tahun berganti tahun, Timun Mas tumbuh menjadi gadis yang riang dan rajin. Lihat! Ia sedang membantu ibunya menyiram tanaman. 'Byur, byur!' air membasahi tanah. Mbok Srini tersenyum bahagia melihat anaknya. Rumah mereka kini penuh canda tawa.",
+        "imageFile": "timun_2.png",
+        "bgColor": "#FEF08A"
+      }
+    ]
+  }
+]
